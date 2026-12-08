@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Candidate Information</title>
+    <link rel="stylesheet" href="./src/input.css" />
+    <link rel="stylesheet" href="./src/output.css" />
+  </head>
+  <body class="bg-[#0A0F1C]">
+    <h3
+      class="font-grotesk font-bold text-[48px] text-[#F1F5F9] pt-5 text-center mb-5"
+    >
+      Candidate Information
+    </h3>
+    <div
+      class="w-[50%] mx-auto p-8 bg-[#040e0b] border-2 border-[#243049] rounded-2xl"
+    >
+      <form action="">
+        <div class="flex">
+          <div class="w-[50%] mr-5">
+            <label
+              for=""
+              class="font-inter font-medium text-[14px] text-[#94A3B8]"
+              >Your name</label
+            >
+            <div class="">
+              <input
+                id="name"
+                type="text"
+                placeholder="Enter your name"
+                class="inline-block placeholder:font-inter placeholder:font-normal placeholder:text-[14px] placeholder:text-[#94A3B8] py-4 pl-3.5 bg-[#243049] rounded-2xl mt-2 outline-0 w-full font-inter font-normal text-[14px] text-[#94A3B8]"
+              />
+            </div>
+          </div>
+          <div class="w-[50%]">
+            <label
+              for=""
+              class="font-inter font-medium text-[14px] text-[#94A3B8]"
+              >Gender</label
+            >
+            <div class="">
+              <input
+                id="gender"
+                type="text"
+                placeholder="Enter your gender"
+                class="inline-block placeholder:font-inter placeholder:font-normal placeholder:text-[14px] placeholder:text-[#94A3B8] py-4 pl-3.5 bg-[#243049] rounded-2xl mt-2 outline-0 w-full font-inter font-normal text-[14px] text-[#94A3B8]"
+              />
+            </div>
+          </div>
+        </div>
+
+        <div class="my-4.5">
+          <label
+            for=""
+            class="font-inter font-medium text-[14px] text-[#94A3B8]"
+            >City</label
+          >
+          <div class="">
+            <input
+              id="city"
+              type="text"
+              placeholder=" Enter your current city name"
+              class="placeholder:font-inter placeholder:font-normal placeholder:text-[14px] placeholder:text-[#94A3B8] py-4 pl-3.5 bg-[#243049] rounded-2xl mt-2 outline-0 w-full font-inter font-normal text-[14px] text-[#94A3B8]"
+            />
+          </div>
+        </div>
+        <div class="">
+          <label
+            for=""
+            class="font-inter font-medium text-[14px] text-[#94A3B8]"
+            >Salary</label
+          ><br />
+
+          <input
+            name=""
+            id="salary"
+            type="number"
+            placeholder="Salary ammount"
+            class="placeholder:font-inter placeholder:font-normal placeholder:text-[14px] placeholder:text-[#94A3B8] py-4 pl-3.5 bg-[#243049] rounded-2xl mt-2 outline-0 w-full font-inter font-normal text-[14px] text-[#94A3B8]"
+          />
+        </div>
+        <div class="">
+          <a
+            href="#"
+            id="submit"
+            class="inline-block font-inter font-semibold text-[15px] text-[#05130A] py-3.5 px-6 bg-[#22C55E] rounded-md mt-9 mr-4 w-full text-center"
+            >Submit
+            <span class="ml-1 items-center"
+              ><i class="fa-solid fa-arrow-right-long"></i></span
+          ></a>
+        </div>
+      </form>
+
+      
+    </div>
+
+    <div id='result' class="text-center mt-12.5 font-bold text-[30px] opacity-0"></div>
+
+    <script src="./js/script.js"></script>
+  </body>
+</html>
